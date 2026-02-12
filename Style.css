@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.father{
+    height:600vh;
+}
+.Nav-Bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:black;
+    background-color: #fff;
+    width: 100%;
+    position: fixed;
+    height: 10vh;
+    font-size: 15px;
+    padding: 40px 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    -webkit-box-shadow: 0px 10px 13px -7px #0000002e, 1px 5px 31px 5px rgba(0,0,0,0);
+    box-shadow: 0px 10px 13px -7px #0000002e, 1px 5px 31px 5px rgba(0,0,0,0); 
+}
+
+.logo {
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.logo-img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-image: url(img.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.nav-contain ul {
+    display: flex;
+    list-style: none;
+    margin-right: 50px;
+    gap: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+ul li a {
+    text-decoration: none;
+    color:black;
+}
+#Home{
+    background-image: url(common-bg.svg);
+    height: 100vh;
+
+}
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 50%;
+    padding: 10px;
+    background-color: white;
+    border-bottom-right-radius: 15px;
+    border-top-right-radius: 15px;
+    transform: translateY(-50%);
+    gap: 10px;
+    font-size: 25px;
+}
+.side-nav a {
+    color: black;
+    text-decoration: none;
+}
+.main-head {
+    padding-top: 15%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.main-head h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    margin-bottom: 2%;
+}
+.main-head p {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+}
+.main-head a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    margin: 2%;
+}
+.main-head a button {
+    display: flex;
+    padding: 10px 50px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color:#7843E9;
+    color: white;
+    cursor: pointer;
+}
+#About{
+    background-color:#fafafa;
+    height: 120vh;
+}
+.About-head {
+    padding-top: 5%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.About-head h1 {
+    font-size: 40px;
+    color: black;
+}
+.About-head p {
+    font-size: 1.11rem;
+    color: #666666;
+}
+
+.under_block{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    border-radius: 10px;
+    width: 3%;
+    height: 1vh;
+    background-color: #7843E9;
+    margin-bottom: 2%;
+}
+.About-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 5%;
+}
+.About-main, .About-skills {
+    background-color: #fafafa;
+    width: 40%;
+    height: 60vh;
+    font-size: 1.08rem;
+}
+.About-main h2{
+    color:black;
+    padding-left: 10px;
+    
+}
+.About-main p{
+    color: #666666;
+    padding: 10px;
+    line-height: 1.7rem;
+}
+.About-main button{
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+    background-color:#7843E9;
+    color: white;
+    cursor: pointer;
+}
+.About-skills h2{
+    margin: 10px;
+}
+.About-skills div{
+    display: inline-block;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10%;
+    color: #666;
+    background-color: rgba(153, 153, 153, 0.2);
+    font-weight: bold;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: .9rem;
+}
+#Projects{
+    background-color:#fff;
+    height: max-content;
+}
+.Projects-head {
+    padding-top: 5%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.Projects-head h1 {
+    font-size: 40px;
+    color: black;
+}
+.Projects-head p {
+    font-size: 1.11rem;
+    color: #666666;
+}
+.responsive{
+    /* width: 100%; */
+    max-width: 900px;
+    height: auto;
+}
+.Projects-1, .Projects-2, .Projects-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 50px; */
+    padding-top: 5%;
+}
+.pj-description {
+    
+    position: relative;
+    right: 100px;
+    width: 40%;
+    font-size: 1.1rem;
+    
+}
+.pj-description button{
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+    background-color:#7843E9;
+    color: white;
+    cursor: pointer;
+}
+#Contact{
+    height: 150vh;
+    background-image: url(common-bg.svg);
+}
+.Contact-head {
+    padding-top: 5%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center; 
+}
+.Contact-head h1 {
+    font-size: 40px;
+    color: black;
+}
+.Contact-form{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5%;
+    
+}
+.Form{
+    background-color: #dad8d8;
+    padding: 50px;
+    border-radius: 10px;
+}
+.form button{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.Contact-form input {
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.Contact-form button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    background-color: #7843E9;
+    color: white;
+    cursor: pointer;
+}
+.contact__form-input {
+    color: #333;
+    padding: 2rem;
+    width: 100%;
+    border: 1px solid #ebebeb;
+    font-size: 1.6rem;
+    letter-spacing: 0px;
+  
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+
+/* @media (max-width: 768px) {
+
+    .nav-contain {
+        display: none; 
+    }
+    .Nav-Bar {
+        justify-content: center; 
+    }
+
+   
+    .main-head h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+    .main-head p {
+        font-size: 16px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    
+    .About-content {
+        flex-direction: column; 
+        padding-top: 20px;
+    }
+    .About-main, .About-skills {
+        width: 90%; 
+        height: auto;
+        padding-bottom: 30px;
+    }
+    
+    
+    .Projects-1, .Projects-2, .Projects-3 {
+        flex-direction: column;
+        padding-top: 10%;
+    }
+    .pj-description {
+        right: 0; 
+        width: 90%;
+        text-align: center;
+        padding: 20px 0;
+    }
+    .pj-description button {
+        margin: 10px auto; 
+        display: block;
+    }
+    .responsive {
+        max-width: 90%;
+    }
+} */
